@@ -1,4 +1,4 @@
-# Nether Clock
+# Minecraft Clock
 
 ## What it does
 
@@ -6,7 +6,7 @@ Shows the time in big blocky pixels with a hard shadow, and the date underneath.
 
 ## How you use it
 
-Right-click the desktop, choose Edit desktop, then Widgets, and add Nether Clock. Drag it where you want it and resize it. Its sizes are `default` (time and date), `time` (time alone) and `seconds` (time with seconds, and the date). Pick another ink colour if white does not suit your wallpaper.
+Right-click the desktop, choose Edit desktop, then Widgets, and add Minecraft Clock. Drag it where you want it and resize it. Its sizes are `default` (time and date), `time` (time alone) and `seconds` (time with seconds, and the date). Pick another ink colour if white does not suit your wallpaper.
 
 ## Why install it
 

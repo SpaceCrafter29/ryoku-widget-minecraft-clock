@@ -1,3 +1,0 @@
-[
-  {"id": "clock", "prefix": "netherClock", "label": "Nether Clock", "icon": "schedule", "kind": "face", "sizes": ["default", "time", "seconds"], "style": "original"}
-]
